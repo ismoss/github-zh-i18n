@@ -2,7 +2,7 @@
 // @name         GitHub 界面汉化
 // @name:zh-CN   GitHub 界面汉化
 // @namespace    github-zh-i18n
-// @version      2026.12.16.1422
+// @version      2026.12.16.1431
 // @description  基于 DeepSeek-V4-Flash 开发的自用 GitHub 翻译插件：纯本地词库、零外链依赖、不翻译用户内容（README/Issue/评论/代码），术语遵循 GitHub 官方词汇表。边用边更新中，遇到未翻译内容可自行编译或等待更新。
 // @author       Moss & WorkBuddy
 // @match        https://github.com/*
@@ -15,7 +15,7 @@
 // ==/UserScript==
 
 /*!
- * github-zh-i18n v2026.12.16.1422
+ * github-zh-i18n v2026.12.16.1431
  * 纯本地词库汉化 GitHub 界面，零网络依赖。
  * 源码: workspace/github-zh-i18n/src
  * 构建: node build.mjs
@@ -4939,7 +4939,29 @@
     "and signing in to your account.": "\u7684 GitHub Mobile \u5E94\u7528\u5E76\u767B\u5F55\u4F60\u7684\u8D26\u6237\u5373\u53EF\u542F\u7528\u3002",
     "Add a passkey": "\u6DFB\u52A0\u901A\u884C\u5BC6\u94A5",
     "You unlocked new Achievements with private contributions! Show them off by including private contributions in your Profile in": "\u4F60\u56E0\u79C1\u6709\u8D21\u732E\u89E3\u9501\u4E86\u65B0\u6210\u5C31\uFF01\u60F3\u5C55\u793A\u5B83\u4EEC\uFF0C\u53EF\u5728\u4E2A\u4EBA\u8D44\u6599\u4E2D\u5F00\u542F\u201C\u5305\u542B\u79C1\u6709\u8D21\u732E\u201D\uFF0C\u524D\u5F80\u4E2A\u4EBA\u8D44\u6599",
-    "Learn more about enabling 2FA": "\u8FDB\u4E00\u6B65\u4E86\u89E3\u5982\u4F55\u542F\u7528 2FA"
+    "Learn more about enabling 2FA": "\u8FDB\u4E00\u6B65\u4E86\u89E3\u5982\u4F55\u542F\u7528 2FA",
+    "Got it": "\u77E5\u9053\u4E86",
+    Interactive: "\u4EA4\u4E92\u5F0F",
+    "Download for Windows": "\u4E0B\u8F7D Windows \u7248",
+    "Pin your homepage": "\u56FA\u5B9A\u4F60\u7684\u4E3B\u9875",
+    "Choose whether github.com opens to Home or Feed. Select the pin next to either one.": "\u9009\u62E9 github.com \u6253\u5F00\u65F6\u663E\u793A\u9996\u9875\u8FD8\u662F\u52A8\u6001\u6D41\u3002\u70B9\u51FB\u4EFB\u610F\u4E00\u9879\u65C1\u8FB9\u7684\u56FE\u9489\u5373\u53EF\u56FA\u5B9A\u3002",
+    "The GitHub Copilot app": "GitHub Copilot \u5E94\u7528",
+    "An agent-driven desktop experience built natively on GitHub.": "\u539F\u751F\u6784\u5EFA\u4E8E GitHub\u3001\u7531\u667A\u80FD\u4F53\u9A71\u52A8\u7684\u684C\u9762\u7AEF\u4F53\u9A8C\u3002",
+    "Learn more about our two-factor authentication initiative": "\u8FDB\u4E00\u6B65\u4E86\u89E3\u6211\u4EEC\u7684\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u8BA1\u5212",
+    "Preferred 2FA method": "\u9996\u9009 2FA \u65B9\u5F0F",
+    "Set your preferred method to use for two-factor authentication when signing into GitHub.": "\u8BBE\u7F6E\u767B\u5F55 GitHub \u65F6\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u9996\u9009\u4F7F\u7528\u7684\u65B9\u5F0F\u3002",
+    "Two-factor methods": "\u53CC\u56E0\u7D20\u9A8C\u8BC1\u65B9\u5F0F",
+    "Authenticator app": "\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528",
+    "Use an authentication app or browser extension to get two-factor authentication codes when prompted.": "\u6536\u5230\u63D0\u793A\u65F6\uFF0C\u4F7F\u7528\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u6216\u6D4F\u89C8\u5668\u6269\u5C55\u83B7\u53D6\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u9A8C\u8BC1\u7801\u3002",
+    "SMS/Text message": "\u77ED\u4FE1/\u6587\u672C\u6D88\u606F",
+    "Less secure": "\u5B89\u5168\u6027\u8F83\u4F4E",
+    "Get one-time codes sent to your phone via SMS to complete authentication requests. We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. It is recommended to use an Authenticator app instead of SMS.": "\u83B7\u53D6\u901A\u8FC7\u77ED\u4FE1\u53D1\u9001\u5230\u4F60\u624B\u673A\u7684\u4E00\u6B21\u6027\u9A8C\u8BC1\u7801\uFF0C\u4EE5\u5B8C\u6210\u8EAB\u4EFD\u9A8C\u8BC1\u8BF7\u6C42\u3002\u6211\u4EEC\u5F3A\u70C8\u5EFA\u8BAE\u4E0D\u8981\u4F7F\u7528\u77ED\u4FE1\uFF0C\u56E0\u4E3A\u5B83\u5BB9\u6613\u88AB\u62E6\u622A\uFF0C\u65E0\u6CD5\u62B5\u5FA1\u7F51\u7EDC\u9493\u9C7C\u653B\u51FB\uFF0C\u800C\u4E14\u9001\u8FBE\u53EF\u9760\u6027\u96BE\u4EE5\u4FDD\u8BC1\u3002\u5EFA\u8BAE\u4F7F\u7528\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u4EE3\u66FF\u77ED\u4FE1\u3002",
+    "Security keys are webauthn credentials that can only be used as a second factor of authentication.": "\u5B89\u5168\u5BC6\u94A5\u662F\u57FA\u4E8E WebAuthn \u7684\u51ED\u8BC1\uFF0C\u53EA\u80FD\u7528\u4F5C\u8EAB\u4EFD\u9A8C\u8BC1\u7684\u7B2C\u4E8C\u91CD\u56E0\u7D20\u3002",
+    "GitHub Mobile can be used for two-factor authentication by installing the GitHub Mobile app and signing in to your account.": "\u5B89\u88C5 GitHub Mobile \u5E94\u7528\u5E76\u767B\u5F55\u4F60\u7684\u8D26\u6237\uFF0C\u5373\u53EF\u5C06 GitHub Mobile \u7528\u4E8E\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u3002",
+    "Recovery options": "\u6062\u590D\u9009\u9879",
+    "Recovery codes": "\u6062\u590D\u7801",
+    Viewed: "\u5DF2\u67E5\u770B",
+    "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "\u5982\u679C\u4F60\u65E0\u6CD5\u8BBF\u95EE\u8BBE\u5907\u4E14\u65E0\u6CD5\u63A5\u6536\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u9A8C\u8BC1\u7801\uFF0C\u53EF\u4EE5\u4F7F\u7528\u6062\u590D\u7801\u8BBF\u95EE\u4F60\u7684\u8D26\u6237\u3002"
   };
 
   // src/locales/glossary.json
@@ -5128,7 +5150,8 @@
     YubiKey: "YubiKey",
     "Touch ID": "Touch ID",
     "Windows Hello": "Windows Hello",
-    PIN: "PIN"
+    PIN: "PIN",
+    "Copilot Fusion": "Copilot Fusion"
   };
 
   // src/core/collector.ts
