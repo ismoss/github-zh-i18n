@@ -175,5 +175,13 @@
   "/docs": "/docs",
   "IDE": "IDE",
   "Node.js": "Node.js",
-  "ORCID.org": "ORCID.org"
+  "ORCID.org": "ORCID.org",
+  "1Password": "1Password",
+  "Authy": "Authy",
+  "Keeper": "Keeper",
+  "Microsoft Authenticator": "Microsoft Authenticator",
+  "YubiKey": "YubiKey",
+  "Touch ID": "Touch ID",
+  "Windows Hello": "Windows Hello",
+  "PIN": "PIN"
 }

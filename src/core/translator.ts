@@ -1115,6 +1115,12 @@ const RULES: Array<(s: string) => string | null> = [
     if (m) return `这会将 ${m[1]} 与你的社交身份提供方断开连接。你将无法再将其用作密码替代方式。`;
     return null;
   },
+  // 2FA 开通后提示（生效日期动态）：'Because of your contributions on GitHub, two-factor authentication will be required for your account starting Jan 29, 2027. Thank you for helping keep the ecosystem safe!'
+  (s) => {
+    const m = /^Because of your contributions on GitHub, two-factor authentication will be required for your account starting ([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\. Thank you for helping keep the ecosystem safe!$/.exec(s);
+    if (m && MONTH_CN[m[1]]) return `由于你对 GitHub 的贡献，从 ${m[3]}年${MONTH_CN[m[1]]}月${m[2]}日 起，你的账户将必须启用双因素身份验证。感谢你为维护生态安全所做的贡献！`;
+    return null;
+  },
   // 兜底:'Learn more about X'(放在最后,具体句已有词条的会先精确命中)
   (s) => {
     const m = /^Learn more about (.+)$/.exec(s);

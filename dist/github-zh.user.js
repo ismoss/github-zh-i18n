@@ -2,7 +2,7 @@
 // @name         GitHub 界面汉化
 // @name:zh-CN   GitHub 界面汉化
 // @namespace    github-zh-i18n
-// @version      2026.10.24.1851
+// @version      2026.12.16.1422
 // @description  基于 DeepSeek-V4-Flash 开发的自用 GitHub 翻译插件：纯本地词库、零外链依赖、不翻译用户内容（README/Issue/评论/代码），术语遵循 GitHub 官方词汇表。边用边更新中，遇到未翻译内容可自行编译或等待更新。
 // @author       Moss & WorkBuddy
 // @match        https://github.com/*
@@ -15,7 +15,7 @@
 // ==/UserScript==
 
 /*!
- * github-zh-i18n v2026.10.24.1851
+ * github-zh-i18n v2026.12.16.1422
  * 纯本地词库汉化 GitHub 界面，零网络依赖。
  * 源码: workspace/github-zh-i18n/src
  * 构建: node build.mjs
@@ -4910,7 +4910,36 @@
     "The Download": "The Download \u901A\u8BAF",
     "Get the latest developer and open source news": "\u83B7\u53D6\u6700\u65B0\u7684\u5F00\u53D1\u8005\u4E0E\u5F00\u6E90\u8D44\u8BAF",
     "Loading usage data...": "\u6B63\u5728\u52A0\u8F7D\u7528\u91CF\u6570\u636E\u2026",
-    "No usage data found for the selected filters.": "\u6240\u9009\u7B5B\u9009\u6761\u4EF6\u4E0B\u6CA1\u6709\u7528\u91CF\u6570\u636E\u3002"
+    "No usage data found for the selected filters.": "\u6240\u9009\u7B5B\u9009\u6761\u4EF6\u4E0B\u6CA1\u6709\u7528\u91CF\u6570\u636E\u3002",
+    "Download your recovery codes": "\u4E0B\u8F7D\u4F60\u7684\u6062\u590D\u7801",
+    "Keep your recovery codes in a safe spot": "\u5C06\u6062\u590D\u7801\u4FDD\u5B58\u5728\u5B89\u5168\u7684\u5730\u65B9",
+    "If you lose your device and don't have the recovery codes, you will lose access to your account.": "\u5982\u679C\u4F60\u4E22\u5931\u4E86\u8BBE\u5907\u4E14\u6CA1\u6709\u6062\u590D\u7801\uFF0C\u4F60\u5C06\u65E0\u6CD5\u8BBF\u95EE\u4F60\u7684\u8D26\u6237\u3002",
+    "You can use recovery codes as a second factor to authenticate in case you lose access to your device. We recommend saving them with a secure password manager such as": "\u4F60\u53EF\u4EE5\u5C06\u6062\u590D\u7801\u7528\u4F5C\u7B2C\u4E8C\u91CD\u56E0\u7D20\uFF0C\u4EE5\u4FBF\u5728\u65E0\u6CD5\u4F7F\u7528\u8BBE\u5907\u65F6\u5B8C\u6210\u8EAB\u4EFD\u9A8C\u8BC1\u3002\u6211\u4EEC\u5EFA\u8BAE\u5C06\u5176\u4FDD\u5B58\u5728\u5B89\u5168\u7684\u5BC6\u7801\u7BA1\u7406\u5668\u4E2D\uFF0C\u4F8B\u5982",
+    "Enable two-factor authentication (2FA)": "\u542F\u7528\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\uFF082FA\uFF09",
+    "Setup authenticator app": "\u8BBE\u7F6E\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528",
+    "Authenticator apps and browser extensions like": "\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u548C\u6D4F\u89C8\u5668\u6269\u5C55\uFF08\u4F8B\u5982",
+    ", etc. generate one-time passwords that are used as a second factor to verify your identity when prompted during sign-in.": "\u7B49\uFF09\u4F1A\u751F\u6210\u4E00\u6B21\u6027\u5BC6\u7801\uFF0C\u5728\u767B\u5F55\u8FC7\u7A0B\u4E2D\u6536\u5230\u63D0\u793A\u65F6\u7528\u4F5C\u9A8C\u8BC1\u4F60\u8EAB\u4EFD\u7684\u7B2C\u4E8C\u91CD\u56E0\u7D20\u3002",
+    "Scan the QR code": "\u626B\u63CF\u4E8C\u7EF4\u7801",
+    "Use an authenticator app or browser extension to scan.": "\u4F7F\u7528\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u6216\u6D4F\u89C8\u5668\u6269\u5C55\u8FDB\u884C\u626B\u63CF\u3002",
+    "Unable to scan? You can use the": "\u65E0\u6CD5\u626B\u63CF\uFF1F\u4F60\u53EF\u4EE5\u4F7F\u7528",
+    "setup key": "\u8BBE\u7F6E\u5BC6\u94A5",
+    "to manually configure your authenticator app.": "\u624B\u52A8\u914D\u7F6E\u4F60\u7684\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u3002",
+    "Verify the code from the app": "\u9A8C\u8BC1\u5E94\u7528\u4E2D\u7684\u9A8C\u8BC1\u7801",
+    "Alternative 2FA option:": "\u5176\u4ED6 2FA \u65B9\u5F0F\uFF1A",
+    "SMS authentication": "\u77ED\u4FE1\u9A8C\u8BC1",
+    "Get one-time codes sent to your phone via SMS to complete authentication requests.": "\u83B7\u53D6\u901A\u8FC7\u77ED\u4FE1\u53D1\u9001\u5230\u4F60\u624B\u673A\u7684\u4E00\u6B21\u6027\u9A8C\u8BC1\u7801\uFF0C\u4EE5\u5B8C\u6210\u9A8C\u8BC1\u8BF7\u6C42\u3002",
+    "Two-factor authentication (2FA) is now enabled for your GitHub account": "\u4F60\u7684 GitHub \u8D26\u6237\u5DF2\u542F\u7528\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\uFF082FA\uFF09",
+    "You have enabled two-factor authentication using your authenticator app.": "\u4F60\u5DF2\u4F7F\u7528\u8EAB\u4EFD\u9A8C\u8BC1\u5668\u5E94\u7528\u542F\u7528\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u3002",
+    "Don't get locked out, configure additional authentication methods": "\u522B\u8BA9\u81EA\u5DF1\u88AB\u9501\u5728\u5916\u9762\uFF0C\u914D\u7F6E\u5176\u4ED6\u8EAB\u4EFD\u9A8C\u8BC1\u65B9\u5F0F",
+    "Configuring additional authentication methods will help you gain access to your account in case you lose your device and don't have your recovery codes.": "\u914D\u7F6E\u5176\u4ED6\u8EAB\u4EFD\u9A8C\u8BC1\u65B9\u5F0F\u53EF\u4EE5\u5728\u4F60\u4E22\u5931\u8BBE\u5907\u4E14\u6CA1\u6709\u6062\u590D\u7801\u65F6\uFF0C\u5E2E\u52A9\u4F60\u91CD\u65B0\u8BBF\u95EE\u8D26\u6237\u3002",
+    "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method.": "\u901A\u884C\u5BC6\u94A5\u662F\u57FA\u4E8E WebAuthn \u7684\u51ED\u8BC1\uFF0C\u53EF\u901A\u8FC7\u89E6\u63A7\u3001\u9762\u5BB9\u8BC6\u522B\u3001\u8BBE\u5907\u5BC6\u7801\u6216 PIN \u9A8C\u8BC1\u4F60\u7684\u8EAB\u4EFD\u3002\u5B83\u4EEC\u53EF\u4EE5\u7528\u6765\u66FF\u4EE3\u5BC6\u7801\uFF0C\u4E5F\u53EF\u4F5C\u4E3A\u4E00\u79CD 2FA \u65B9\u5F0F\u3002",
+    "Security keys": "\u5B89\u5168\u5BC6\u94A5",
+    "Use your device with Touch ID, Windows Hello, etc. or a physical security key (e.g. YubiKey)": "\u4F7F\u7528\u652F\u6301\u89E6\u63A7 ID\u3001Windows Hello \u7B49\u7684\u8BBE\u5907\uFF0C\u6216\u5B9E\u4F53\u5B89\u5168\u5BC6\u94A5\uFF08\u4F8B\u5982 YubiKey\uFF09",
+    "The GitHub Mobile app on your phone can be used as a 2FA method. Enable it by installing the GitHub Mobile app for": "\u624B\u673A\u4E0A\u7684 GitHub Mobile \u5E94\u7528\u53EF\u7528\u4F5C 2FA \u65B9\u5F0F\u3002\u5B89\u88C5\u9002\u7528\u4E8E",
+    "and signing in to your account.": "\u7684 GitHub Mobile \u5E94\u7528\u5E76\u767B\u5F55\u4F60\u7684\u8D26\u6237\u5373\u53EF\u542F\u7528\u3002",
+    "Add a passkey": "\u6DFB\u52A0\u901A\u884C\u5BC6\u94A5",
+    "You unlocked new Achievements with private contributions! Show them off by including private contributions in your Profile in": "\u4F60\u56E0\u79C1\u6709\u8D21\u732E\u89E3\u9501\u4E86\u65B0\u6210\u5C31\uFF01\u60F3\u5C55\u793A\u5B83\u4EEC\uFF0C\u53EF\u5728\u4E2A\u4EBA\u8D44\u6599\u4E2D\u5F00\u542F\u201C\u5305\u542B\u79C1\u6709\u8D21\u732E\u201D\uFF0C\u524D\u5F80\u4E2A\u4EBA\u8D44\u6599",
+    "Learn more about enabling 2FA": "\u8FDB\u4E00\u6B65\u4E86\u89E3\u5982\u4F55\u542F\u7528 2FA"
   };
 
   // src/locales/glossary.json
@@ -5091,7 +5120,15 @@
     "/docs": "/docs",
     IDE: "IDE",
     "Node.js": "Node.js",
-    "ORCID.org": "ORCID.org"
+    "ORCID.org": "ORCID.org",
+    "1Password": "1Password",
+    Authy: "Authy",
+    Keeper: "Keeper",
+    "Microsoft Authenticator": "Microsoft Authenticator",
+    YubiKey: "YubiKey",
+    "Touch ID": "Touch ID",
+    "Windows Hello": "Windows Hello",
+    PIN: "PIN"
   };
 
   // src/core/collector.ts
@@ -6430,6 +6467,12 @@
     (s) => {
       const m = /^This will disconnect (\S+@\S+) from your social identity provider\. You will no longer be able to use it as a password alternative\.$/.exec(s);
       if (m) return `\u8FD9\u4F1A\u5C06 ${m[1]} \u4E0E\u4F60\u7684\u793E\u4EA4\u8EAB\u4EFD\u63D0\u4F9B\u65B9\u65AD\u5F00\u8FDE\u63A5\u3002\u4F60\u5C06\u65E0\u6CD5\u518D\u5C06\u5176\u7528\u4F5C\u5BC6\u7801\u66FF\u4EE3\u65B9\u5F0F\u3002`;
+      return null;
+    },
+    // 2FA 开通后提示（生效日期动态）：'Because of your contributions on GitHub, two-factor authentication will be required for your account starting Jan 29, 2027. Thank you for helping keep the ecosystem safe!'
+    (s) => {
+      const m = /^Because of your contributions on GitHub, two-factor authentication will be required for your account starting ([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\. Thank you for helping keep the ecosystem safe!$/.exec(s);
+      if (m && MONTH_CN[m[1]]) return `\u7531\u4E8E\u4F60\u5BF9 GitHub \u7684\u8D21\u732E\uFF0C\u4ECE ${m[3]}\u5E74${MONTH_CN[m[1]]}\u6708${m[2]}\u65E5 \u8D77\uFF0C\u4F60\u7684\u8D26\u6237\u5C06\u5FC5\u987B\u542F\u7528\u53CC\u56E0\u7D20\u8EAB\u4EFD\u9A8C\u8BC1\u3002\u611F\u8C22\u4F60\u4E3A\u7EF4\u62A4\u751F\u6001\u5B89\u5168\u6240\u505A\u7684\u8D21\u732E\uFF01`;
       return null;
     },
     // 兜底:'Learn more about X'(放在最后,具体句已有词条的会先精确命中)
